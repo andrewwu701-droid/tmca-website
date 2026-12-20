@@ -53,6 +53,7 @@ html[data-mode="en"] .sample .en{margin:0}
 <a href="#news"><span class="zh">消息與活動</span><span class="en">News &amp; events</span></a>
 <a href="#membership"><span class="zh">會員</span><span class="en">Membership</span></a>
 
+<a href="#laws"><span class="zh">法規</span><span class="en">Regulations</span></a>
 <a class="don" href="#donate"><span class="zh">捐款</span><span class="en">Donate</span></a>
 <a href="#contact"><span class="zh">聯絡</span><span class="en">Contact</span></a>
 </nav>
@@ -402,8 +403,60 @@ html[data-mode="en"] .officer .tbd .en{margin:0}
 <li><span class="r"><span class="zh">監事</span><span class="en">Supervisor</span></span><span class="n">張廉崧</span></li><li><span class="r"><span class="zh">監事</span><span class="en">Supervisor</span></span><span class="n">羅晏駿</span></li>
 </ul>
 <h4 style="margin-top:28px"><span class="zh">秘書長</span><span class="en">Secretary-general</span></h4><ul>
-<li><span class="r"><span class="zh">秘書長</span><span class="en">Secretary-general</span></span><span class="n">沈泰詰</span></li>
+<li><span class="r"><span class="zh">秘書長</span><span class="en">Secretary-general</span></span><span class="n">沈泰頡</span></li>
 </ul></section>
+</div>
+</div>
+</section>
+
+<style>
+.lawbar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:28px}
+.lawbar input{max-width:360px}
+#law-count{color:var(--muted);font-size:14px}
+.toc{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.toc button{font:500 14px var(--sans);background:var(--surface);color:var(--blue);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer}
+.toc button:hover{border-color:var(--blue);background:var(--navy-soft)}
+.law{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--blue);border-radius:4px;padding:32px 36px}
+.law h3{font-size:26px;margin:0 0 6px;color:var(--navy)}
+.law .meta{margin:0 0 8px;color:var(--muted);font-size:15px}
+.ch{font-family:var(--serif);font-size:20px;color:var(--blue);margin:36px 0 4px;padding-top:20px;border-top:1px solid var(--line);scroll-margin-top:96px}
+.art{display:grid;grid-template-columns:5.2em 1fr;gap:4px 16px;padding:14px 0;border-top:1px dashed var(--line);scroll-margin-top:96px}
+.ch + .art{border-top:0}
+.art .no{font-weight:700;color:var(--navy)}
+.art .tx p{margin:0 0 4px}
+.art .tx p.it{padding-left:1.4em;text-indent:-1.4em;margin-left:1.4em}
+.future{margin:28px 0 0;padding:16px 20px;background:var(--navy-soft);border-left:4px solid var(--blue)}
+.future h3{font-family:var(--sans);font-size:17px;font-weight:700;margin-bottom:6px}
+.future ul{margin:0;padding-left:1.2em;color:var(--muted);font-size:15px}
+@media (max-width:560px){.law{padding:20px 16px}.art{grid-template-columns:1fr}}
+</style>
+<section class="sec view" id="v-laws" data-view="laws">
+<div class="wrap">
+<p class="eyebrow">Regulations</p>
+<h2><span class="zh">法規資料庫</span><span class="en">Regulations database</span></h2>
+<p class="intro"><span class="zh">收錄本會組織章程全文，可輸入關鍵字查詢條文。</span><span class="en">The full text of our bylaws, searchable by keyword. The bylaws are available in Chinese only.</span></p>
+<div class="lawbar">
+<label for="law-q" style="display:block;font-weight:500"><span class="zh">搜尋條文</span><span class="en">Search articles</span></label>
+<input id="law-q" type="search" placeholder="例如：會費、理事、解散" autocomplete="off">
+<span id="law-count" role="status"></span>
+</div>
+<div class="toc" aria-label="章節 Chapters"><button type="button" data-go="law-c0">第一章 總則</button><button type="button" data-go="law-c1">第二章 會員、理事及監事</button><button type="button" data-go="law-c2">第三章 組織及職權</button><button type="button" data-go="law-c3">第四章 會議</button><button type="button" data-go="law-c4">第五章 經費及會計</button><button type="button" data-go="law-c5">第六章 附則</button></div>
+<article class="law" id="law-doc">
+<h3>臺灣微國家文化協會章程</h3>
+<p class="meta">115 年 7 月 25 日第一次會員大會審議通過</p>
+<p class="meta">內政部 115 年 8 月台內團字第 1150031046 號函准予備查</p>
+<h4 class="ch" id="law-c0">第一章　總則</h4><div class="art"><div class="no">第一條</div><div class="tx"><p>本會名稱為臺灣微國家文化協會（以下簡稱本會），英文名稱為 Taiwan Micronation Cultural Association(TMCA)。</p></div></div><div class="art"><div class="no">第二條</div><div class="tx"><p>本會為依法設立、非以營利為目的之公益性社會團體，以研究、推廣及交流微國家相關之文化、歷史、制度與社會現象為宗旨，增進社會大眾對微國家文化之認識與理解，促進公民文化素養與公共議題之理性討論。</p></div></div><div class="art"><div class="no">第三條</div><div class="tx"><p>本會之任務如下，並依相關法令規定推動及執行：</p><p class="it">一、蒐集、研究及整理微國家相關之文化、歷史、制度及社會發展資料。</p><p class="it">二、辦理微國家文化相關之推廣活動。</p><p class="it">三、從事微國家文化相關之出版、編輯、翻譯及數位內容製作。</p><p class="it">四、促進國內外相關團體、學術機構及民間組織之交流與合作。</p><p class="it">五、舉辦或參與文化展覽、交流活動及相關文化推廣事務。</p><p class="it">六、培育與支持青年及社會大眾參與文化與公共議題之能力。</p><p class="it">七、其他符合微國家及文化間交流之相關事項。</p></div></div><div class="art"><div class="no">第四條</div><div class="tx"><p>本會之主管機關為內政部，本會之目的事業應受各該事業主管機關之指導、監督。</p></div></div><div class="art"><div class="no">第五條</div><div class="tx"><p>本會以全國行政區域為組織區域。</p></div></div><div class="art"><div class="no">第六條</div><div class="tx"><p>本會會址設於主管機關所轄地區，並得報經主管機關核准設分支機構。</p><p>前項分支機構組織簡則經會員（會員代表）大會通過，報請主管機關核准後行之。</p><p>會址及分支機構之地址於設置及變更時，應函報主管機關核備。</p></div></div><h4 class="ch" id="law-c1">第二章　會員、理事及監事</h4><div class="art"><div class="no">第七條</div><div class="tx"><p>本會會員及會費分類如下：</p><p class="it">一、個人會員：凡贊同本會宗旨、具有對於微國家之興趣及熱忱者，填具入會申請書，經理事會審查通過，並繳納會費後，為個人會員；入會費新臺幣 200 元，於會員入會時繳納；常年會費 100 元。</p><p class="it">二、團體會員：凡贊同本會宗旨之機構或團體，填具入會申請書，經理事會審查通過，並繳納會費後，為團體會員，團體會員推派代表 2 人，以行使會員權利；入會費新臺幣 3000 元，於會員入會時繳納；常年會費 1500 元。</p><p class="it">三、贊助會員：凡贊同本會宗旨且贊助本會經費、資源之個人或團體，填具入會申請書，經理事會審查通過後，為贊助會員。</p></div></div><div class="art"><div class="no">第八條</div><div class="tx"><p>會員（會員代表）有表決權、選舉權、被選舉權與罷免權。每一會員（會員代表）為一權。</p><p>贊助會員無前項權利。</p></div></div><div class="art"><div class="no">第九條</div><div class="tx"><p>本會理事及監事，任期 2 年。</p></div></div><div class="art"><div class="no">第十條</div><div class="tx"><p>本會置理事 9 人（含常務理事 3 人，其中 1 人為理事長）、候補理事 2 人。</p><p>常務理事，由全體理事互選之。</p><p>理事長，由全體理事就常務理事中選舉之。</p></div></div><div class="art"><div class="no">第十一條</div><div class="tx"><p>本會置監事 3 人（其中 1 人為常務監事）、候補監事 1 人。</p><p>監事會置常務監事，由監事互選之，監察日常會務，並擔任監事會主席。</p></div></div><div class="art"><div class="no">第十二條</div><div class="tx"><p>會員有遵守本會章程、決議及繳納會費之義務。</p><p>會員未繳納會費者，不得享有會員權利，連續 2 年未繳納會費者，視為自動退會。會員經出會、退會或停權處分，如欲申請復會或復權時，除有正當理由經理事會審核通過者外，應繳清前所積欠之會費。</p></div></div><div class="art"><div class="no">第十三條</div><div class="tx"><p>會員（會員代表）有違反法令、章程或不遵守會員大會決議時，得經理事會決議，予以警告或停權處分，其危害團體情節重大者，得經會員大會決議予以除名。</p></div></div><div class="art"><div class="no">第十四條</div><div class="tx"><p>會員有下列情事之一者，為出會：</p><p class="it">一、死亡。</p><p class="it">二、喪失會員資格者。</p><p class="it">三、經會員（會員代表）大會決議除名者。</p></div></div><div class="art"><div class="no">第十五條</div><div class="tx"><p>會員得以書面敘明理由向本會聲明退會。</p></div></div><h4 class="ch" id="law-c2">第三章　組織及職權</h4><div class="art"><div class="no">第十六條</div><div class="tx"><p>本會以會員大會為最高權力機構。會員（會員代表）人數超過 300 人以上者，得分區比例選出會員代表，再合開會員代表大會，行使會員大會職權。會員代表任期與理事、監事相同，其名額及選舉辦法由理事會通過後實施，並報主管機關備查。</p></div></div><div class="art"><div class="no">第十七條</div><div class="tx"><p>會員（會員代表）大會之職權如下：</p><p class="it">一、訂定與變更章程。</p><p class="it">二、選舉及罷免理事、監事。</p><p class="it">三、議決入會費、常年會費、事業費及會員捐款之數額及方式。</p><p class="it">四、議決年度工作計畫、報告及預算、決算。</p><p class="it">五、議決會員（會員代表）之除名處分。</p><p class="it">六、議決財產之買賣、轉讓或他項權利設定等處分。</p><p class="it">七、議決本會之解散。</p><p class="it">八、議決與會員權利義務有關之其他重大事項。</p><p>前項第八款重大事項之範圍由理事會定之。</p></div></div><div class="art"><div class="no">第十八條</div><div class="tx"><p>本會理事、監事，由會員（會員代表）選舉之，分別成立理事會、監事會。</p><p>選舉前項理事、監事時，依計票情形得同時選出候補理事，候補監事，遇理事、監事出缺時，分別依序遞補之。</p><p>理事會得提出下屆理事、監事候選人參考名單。</p><p>理事、監事得採用通訊選舉。通訊選舉辦法由理事會通過後實施，並報主管機關備查。</p></div></div><div class="art"><div class="no">第十九條</div><div class="tx"><p>理事長對內綜理督導會務，對外代表本會，並擔任會員大會、理事會主席。</p><p>理事長因事不能執行職務時，應指定常務理事 1 人代理之，未指定或不能指定時，由常務理事互推 1 人代理之。</p><p>理事長、常務理事出缺時，應於 1 個月內補選之。</p></div></div><div class="art"><div class="no">第二十條</div><div class="tx"><p>理事會之職權如下：</p><p class="it">一、審定會員（會員代表）之資格。</p><p class="it">二、選舉及罷免常務理事、理事長。</p><p class="it">三、議決理事、常務理事及理事長之辭職。</p><p class="it">四、聘免工作人員。</p><p class="it">五、擬訂年度工作計畫、報告及預算、決算。</p><p class="it">六、得提出下屆理事、監事候選人參考名單。</p><p class="it">七、其他應執行事項。</p></div></div><div class="art"><div class="no">第二十一條</div><div class="tx"><p>常務監事因事不能執行職務時，應指定監事 1 人代理之，未指定或不能指定時，由監事互推 1 人代理之。</p><p>監事會主席（常務監事）出缺時，應於 1 個月內補選之。</p></div></div><div class="art"><div class="no">第二十二條</div><div class="tx"><p>監事會之職權如下：</p><p class="it">一、監察理事會工作之執行。</p><p class="it">二、審核年度決算。</p><p class="it">三、選舉及罷免常務監事。</p><p class="it">四、議決監事及常務監事之辭職。</p><p class="it">五、其他應監察事項。</p></div></div><div class="art"><div class="no">第二十三條</div><div class="tx"><p>理事、監事均為無給職，連選得連任。理事長之連任，以 1 次為限。理事、監事之任期自召開本屆第 1 次理事會之日起計算。</p></div></div><div class="art"><div class="no">第二十四條</div><div class="tx"><p>理事、監事有下列情事之一者，應即解任：</p><p class="it">一、喪失會員（會員代表）資格者。</p><p class="it">二、因故辭職經理事會或監事會決議通過者。</p><p class="it">三、被罷免或撤免者。</p><p class="it">四、受停權處分期間逾任期二分之一者。</p></div></div><div class="art"><div class="no">第二十五條</div><div class="tx"><p>本會置秘書長 1 人，承理事長之命處理本會事務，其他工作人員若干人，提經理事會通過後聘免之。</p><p>前項工作人員不得由理事、監事擔任。</p><p>工作人員權責及分層負責事項由理事會另定之。</p></div></div><div class="art"><div class="no">第二十六條</div><div class="tx"><p>本會得設各種委員會、小組或其他內部作業組織，其組織簡則經理事會通過後施行，變更時亦同。</p></div></div><div class="art"><div class="no">第二十七條</div><div class="tx"><p>本會得由理事會聘請名譽理事長 1 人，名譽理事、顧問若干人，其聘期與理事、監事之任期同。</p></div></div><h4 class="ch" id="law-c3">第四章　會議</h4><div class="art"><div class="no">第二十八條</div><div class="tx"><p>會員（會員代表）大會分定期會議與臨時會議 2 種，由理事長召集之，召集時除緊急事故之臨時會議外，應於 15 日前通知全體應出席人員。</p><p>定期會議每年召開 1 次，臨時會議於理事會認為必要，或經會員（會員代表）五分之一以上之請求，或監事會函請召集時召開之。</p><p>本會辦理法人登記後，臨時會議經會員（會員代表）十分之一以上之請求召開之。</p><p>會員（會員代表）大會得以視訊會議或其他經中央主管機關公告之方式召集之，簽到及表決方式則配合電子化設備功能辦理。但涉及選舉、補選、罷免事項，應以實體集會方式辦理。</p></div></div><div class="art"><div class="no">第二十九條</div><div class="tx"><p>會員（會員代表）不能親自出席會員大會時，得以書面委託其他會員（會員代表）代理，每 1 會員（會員代表）以代理 1 人為限。</p></div></div><div class="art"><div class="no">第三十條</div><div class="tx"><p>會員（會員代表）大會之決議，以會員（會員代表）過半數之出席，出席人數過半數或較多數之同意行之。但下列事項之決議以出席人數三分之二以上同意行之。</p><p class="it">一、章程之訂定與變更。</p><p class="it">二、會員（會員代表）之除名。</p><p class="it">三、理事、監事之罷免。</p><p class="it">四、財產之處分。</p><p class="it">五、本會之解散。</p><p class="it">六、其他與會員權利義務有關之重大事項。</p><p>本會辦理法人登記後，章程之變更以出席人數四分之三以上之同意或全體會員三分之二以上書面之同意行之；本會之解散，得隨時以全體會員三分之二以上之可決解散之。</p></div></div><div class="art"><div class="no">第三十一條</div><div class="tx"><p>理事會每 6 個月至少舉行會議 1 次，監事會每 6 個月至少舉行會議 1 次，必要時得召開聯席會議或臨時會議。</p><p>前項會議召集時除臨時會議外，應於 7 日前通知全體應出席人員，會議之決議，各以理事、監事過半數之出席，出席人數較多數之同意行之。</p></div></div><div class="art"><div class="no">第三十二條</div><div class="tx"><p>理事應出席理事會議，監事應出席監事會議，理事會、監事會不得委託出席。</p><p>理事會議、監事會議及理監事聯席會議得以視訊會議或其他經中央主管機關公告之方式召集之，理事、監事出席各視訊會議，視為親自出席，簽到及表決方式則配合電子化設備功能辦理。但涉及選舉、補選、罷免事項，應以實體集會方式辦理。</p><p>理事、監事連續 2 次無故缺席理事會、監事會者，視同辭職。</p></div></div><h4 class="ch" id="law-c4">第五章　經費及會計</h4><div class="art"><div class="no">第三十三條</div><div class="tx"><p>本會經費來源如下：</p><p class="it">一、入會費。</p><p class="it">二、常年會費。</p><p class="it">三、事業費。</p><p class="it">四、會員捐款。</p><p class="it">五、委託收益。</p><p class="it">六、基金及其孳息。</p><p class="it">七、其他收入。</p></div></div><div class="art"><div class="no">第三十四條</div><div class="tx"><p>本會會計年度以曆年為準，自每年 1 月 1 日起至 12 月 31 日止。</p><p>本會於會計年度開始前由理事會編造年度工作計畫及收支預算表，並於年度終了後 3 個月內由理事會編造上年度工作報告及會計報告，送監事會審核後造具審核意見書送還理事會，連同當年度工作計畫及收支預算表，提經會員（會員代表）大會通過後報主管機關備查。會員（會員代表）大會因故未能如期召開，可先經本會理事會及監事會或理監事聯席會議通過，事後提報大會追認後，再報請主管機關備查。</p></div></div><div class="art"><div class="no">第三十五條</div><div class="tx"><p>本會於解散後，剩餘財產歸屬所在地之地方自治團體或主管機關指定之機關團體所有。</p><p>本會解散之清算人選任及財產清算程序，如本會經法人登記，除法律另有規定外，依民法之規定辦理；如本會未經法人登記，應依會員（會員代表）大會決議辦理，會員（會員代表）大會無法決議時，由理事長擔任清算人，並準用民法清算之規定。</p></div></div><h4 class="ch" id="law-c5">第六章　附則</h4><div class="art"><div class="no">第三十六條</div><div class="tx"><p>本章程未規定事項，悉依有關法令規定辦理。</p></div></div><div class="art"><div class="no">第三十七條</div><div class="tx"><p>本章程經會員（會員代表）大會通過後施行，並報主管機關核備，變更時亦同。</p></div></div><div class="art"><div class="no">第三十八條</div><div class="tx"><p>本章程經本會 115 年 7 月 25 日第一屆第一次會員大會通過。</p></div></div>
+<p id="law-none" hidden style="margin:24px 0 0;color:var(--muted)"><span class="zh">沒有符合的條文，請換個關鍵字。</span><span class="en">No matching articles. Try another keyword.</span></p>
+</article>
+<div class="future">
+<h3><span class="zh">章程授權另訂、尚未收錄的規章</span><span class="en">Rules the bylaws say will be made separately, not yet included</span></h3>
+<ul>
+<li><span class="zh">分支機構組織簡則（第 6 條）</span><span class="en">Branch organisation rules (Art. 6)</span></li>
+<li><span class="zh">會員代表名額及選舉辦法（第 16 條）</span><span class="en">Delegate quota and election rules (Art. 16)</span></li>
+<li><span class="zh">通訊選舉辦法（第 18 條）</span><span class="en">Postal election rules (Art. 18)</span></li>
+<li><span class="zh">工作人員權責及分層負責事項（第 25 條）</span><span class="en">Staff duties and delegation of authority (Art. 25)</span></li>
+<li><span class="zh">各委員會、小組組織簡則（第 26 條）</span><span class="en">Committee and working-group rules (Art. 26)</span></li>
+</ul>
 </div>
 </div>
 </section>
@@ -494,7 +547,7 @@ footer .en{color:#bcc5de}
 <script>
 (function(){
 var views=[].slice.call(document.querySelectorAll('.view')),links=[].slice.call(document.querySelectorAll('.top nav a'));
-var names={home:'',about:'關於我們',team:'協會團隊',news:'最新消息與活動',donate:'捐款支持',membership:'會員與組織',contact:'聯絡我們'};
+var names={home:'',about:'關於我們',team:'協會團隊',news:'最新消息與活動',donate:'捐款支持',laws:'法規資料庫',membership:'會員與組織',contact:'聯絡我們'};
 function route(first){var h=(location.hash||'#home').slice(1);if(h==='governance')h='membership';if(h==='events')h='news';var v=views.filter(function(x){return x.dataset.view===h})[0]||views[0],k=v.dataset.view;
 views.forEach(function(x){x.classList.toggle('on',x===v)});
 links.forEach(function(a){if(a.getAttribute('href')==='#'+k)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
@@ -530,6 +583,16 @@ var root=document.documentElement,btns=document.querySelectorAll('.lang button')
 function setMode(m){root.setAttribute('data-mode',m);btns.forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.set===m))});root.lang=m==='en'?'en':'zh-Hant';try{localStorage.setItem('tmca-mode',m)}catch(e){}}
 btns.forEach(function(b){b.addEventListener('click',function(){setMode(b.dataset.set)})});
 try{var s=localStorage.getItem('tmca-mode');if(s)setMode(s)}catch(e){}
+})();
+</script>
+<script>
+(function(){
+var q=document.getElementById('law-q'),arts=[].slice.call(document.querySelectorAll('#law-doc .art')),chs=[].slice.call(document.querySelectorAll('#law-doc .ch')),cnt=document.getElementById('law-count'),none=document.getElementById('law-none');
+function run(){var v=q.value.trim(),shown=0;arts.forEach(function(a){var m=!v||a.textContent.indexOf(v)>-1;a.hidden=!m;if(m)shown++});
+chs.forEach(function(c){var n=c.nextElementSibling,any=false;while(n&&!n.classList.contains('ch')){if(n.classList.contains('art')&&!n.hidden)any=true;n=n.nextElementSibling}c.hidden=!any});
+cnt.textContent=v?('共 '+shown+' 條符合 / '+shown+' matching'):'';none.hidden=shown>0}
+q.addEventListener('input',run);
+document.querySelectorAll('.toc button').forEach(function(b){b.addEventListener('click',function(){q.value='';run();var t=document.getElementById(b.dataset.go);if(t)t.scrollIntoView({behavior:'smooth',block:'start'})})});
 })();
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
